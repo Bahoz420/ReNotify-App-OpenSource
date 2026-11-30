@@ -12,6 +12,21 @@ This is the open source edition. Every feature is free, there are no purchases,
 no banners and no advertising, and it sends nothing anywhere unless whoever
 built it chose a statistics server (see [Statistics](#statistics)).
 
+<p align="center">
+  <a href="https://github.com/Bahoz420/ReNotify-App-OpenSource/releases/latest"><b>Download the APK</b></a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.renotify.android">Google Play edition</a> ·
+  <a href="https://re-notify.com">re-notify.com</a>
+</p>
+
+<table>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/history.png" width="190" alt="The history: every notification, also the swiped-away ones"><br><sub>Every notification, also the swiped-away ones</sub></td>
+    <td align="center" valign="top"><img src="docs/screenshots/resent-in-notification-bar.png" width="190" alt="Saved notifications put back into the notification bar"><br><sub>Back into the notification bar</sub></td>
+    <td align="center" valign="top"><img src="docs/screenshots/create-notification.png" width="190" alt="Creating your own notification with date and time"><br><sub>Your own notifications</sub></td>
+    <td align="center" valign="top"><img src="docs/screenshots/app-filter.png" width="190" alt="Choosing which apps are recorded"><br><sub>You choose which apps are recorded</sub></td>
+  </tr>
+</table>
+
 ## Download
 
 Signed APKs are on the
@@ -146,11 +161,21 @@ Security issues please by email, see [SECURITY.md](SECURITY.md).
 ReNotify is developed with the help of AI coding tools. Every change is
 reviewed and tested before it ships.
 
+## More apps by Fluxera
+
+<a href="https://fluxera.us"><img src="docs/fluxera-apps.png" alt="Fluxera apps: Velum, Lumino, AppXpose and ReNotify" width="720"></a>
+
+| App | What it does | Get it |
+|---|---|---|
+| **Velum** | Hide private photos on iPhone | [App Store](https://apps.apple.com/app/id6822656401) · [velum.fluxera.us](https://velum.fluxera.us) |
+| **Lumino** | A cosmic pet game for iPhone | [App Store](https://apps.apple.com/app/id6818081961) · [lumino.fluxera.us](https://lumino.fluxera.us) |
+| **AppXpose** | A privacy check for the apps on your phone | [App Store](https://apps.apple.com/app/id6832552962) · [Google Play](https://play.google.com/store/apps/details?id=com.appxpose.app) · [appxpose.app](https://appxpose.app) |
+
 ## License
 
 The code is licensed under the GNU General Public License v3.0, see
 [LICENSE](LICENSE). Copyright Fluxera LLC.
 
-The name ReNotify, the app icon and the images in `docs/` (icon and banner)
-are not covered by that license. If you publish a modified version, give it a
+The name ReNotify, the app icon and the images in `docs/` (icon, banners and
+screenshots) are not covered by that license. If you publish a modified version, give it a
 different name, icon and application id.
