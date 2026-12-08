@@ -4,6 +4,8 @@
 
 # ReNotify
 
+[![Build](https://github.com/Bahoz420/ReNotify-App-OpenSource/actions/workflows/build.yml/badge.svg)](https://github.com/Bahoz420/ReNotify-App-OpenSource/actions/workflows/build.yml)
+
 A notification history for Android. ReNotify keeps every notification you
 receive, including the ones you swiped away, and can put any of them back into
 your notification bar with its original time.
@@ -76,6 +78,20 @@ To check that an APK really comes from us, compare its signing certificate
   services are never hidden or silenced, by any rule or filter.
 - Whether every notification is captured also depends on the phone's battery
   management. The app shows how to exempt it.
+
+## How it works
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.svg">
+  <img src="docs/architecture-light.svg" width="100%" alt="On the phone: a NotificationListenerService sees every notification, a Room database keeps the searchable history, rules hide or silence by app, keyword and time, a repost engine rebuilds notifications with their original time and icon, and exact alarms run reminders. Off the phone: nothing by default. Statistics only with your own server and the user's consent.">
+</picture>
+
+Everything happens on the phone. A `NotificationListenerService` stores each
+incoming notification in a Room database. Rules decide what is hidden or
+silenced, and whatever they hide still lands in the history. The repost engine
+rebuilds a saved notification with its original time and the app's icon, and a
+tap on it opens that app. Exact alarms run reminders and snoozes. The interface is Jetpack
+Compose with Material 3.
 
 ## Permissions
 
@@ -176,6 +192,6 @@ reviewed and tested before it ships.
 The code is licensed under the GNU General Public License v3.0, see
 [LICENSE](LICENSE). Copyright Fluxera LLC.
 
-The name ReNotify, the app icon and the images in `docs/` (icon, banners and
+The name ReNotify, the app icon and the images in `docs/` (icon, banners, diagrams and
 screenshots) are not covered by that license. If you publish a modified version, give it a
 different name, icon and application id.
