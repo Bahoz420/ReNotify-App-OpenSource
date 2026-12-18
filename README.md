@@ -20,6 +20,27 @@ built it chose a statistics server (see [Statistics](#statistics)).
   <a href="https://re-notify.com">re-notify.com</a>
 </p>
 
+## 🇨🇳 简体中文汉化版 / Sinicized build (fork maintained by [longyun886](https://github.com/longyun886))
+
+**中文** — 本 fork 为上游添加了**完整的简体中文本地化**：新增 `values-zh-rCN`（172 条字符串全量翻译，
+与英文 1:1 对齐，[PR #1](https://github.com/Bahoz420/ReNotify-App-OpenSource/pull/1) 已提交上游），
+并通过 CI 构建签名 APK 发布，无需改动任何代码——语言跟随系统的「应用语言」设置（Android 13+）。
+
+**English** — this fork adds a **complete Simplified Chinese localization** (`values-zh-rCN`, 172 strings,
+1:1 key parity, offered upstream via [PR #1](https://github.com/Bahoz420/ReNotify-App-OpenSource/pull/1))
+and publishes CI-built, signed APKs. No code changes: the language follows Android's per-app locale (13+).
+
+| 项目 / Item | 链接 / Link |
+|---|---|
+| 汉化版 APK 下载 / Localized APK | **[v1.9.1-zh-rCN Release](https://github.com/longyun886/ReNotify-App-OpenSource/releases/tag/v1.9.1-zh-rCN)** |
+| 全部发布与校验和 / All releases & checksums | <https://github.com/longyun886/ReNotify-App-OpenSource/releases> |
+| 汉化改动 / What changed | `app/src/main/res/values-zh-rCN/strings.xml`（仅新增资源 / resources only） |
+| 上游 PR / Upstream PR | [Bahoz420/ReNotify-App-OpenSource#1](https://github.com/Bahoz420/ReNotify-App-OpenSource/pull/1) |
+| 汉化流水线 / Build pipeline | 分支 `ci/zh-rCN-release`（签名 release 构建 + tag 自动发版） |
+
+> ⚠️ 签名说明 / Signature note：fork 使用自有密钥签名 / fork-signed with its own key ——
+> 与官方包互升级需先卸载 / uninstall required when switching between official and fork builds。
+
 <table>
   <tr>
     <td align="center" valign="top"><img src="docs/screenshots/history.png" width="190" alt="The history: every notification, also the swiped-away ones"><br><sub>Every notification, also the swiped-away ones</sub></td>
