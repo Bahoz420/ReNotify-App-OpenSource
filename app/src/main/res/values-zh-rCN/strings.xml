@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReNotify</string>
+
+    <string name="action_select">选择</string>
+    <string name="action_done">完成</string>
+    <string name="action_cancel">取消</string>
+    <string name="search_hint">搜索</string>
+    <string name="resend_all">全部重发</string>
+    <string name="section_history">历史记录</string>
+    <string name="badge_removed">已移除</string>
+    <string name="action_resend">重发</string>
+    <string name="select_all">全选</string>
+    <string name="action_delete">删除</string>
+    <string name="action_send">发送</string>
+    <string name="action_send_count">发送（%1$d）</string>
+    <string name="snackbar_sent_one">已重发 1 条通知</string>
+    <string name="snackbar_sent_many">已重发 %1$d 条通知</string>
+
+    <string name="empty_none_title">暂无通知</string>
+    <string name="empty_none_sub">新通知会自动出现在这里。</string>
+    <string name="empty_noaccess_title">尚未获得使用权</string>
+    <string name="empty_noaccess_sub">请先允许通知使用权。</string>
+    <string name="first_day_title">你的历史记录从此开始</string>
+    <string name="first_day_body">从现在起，ReNotify 会保存每一条通知——即使你把它划掉。状态栏里现存的通知已经在这里了。在完成设置之前已被清除的通知无法找回，任何应用都无法恢复它们。</string>
+    <string name="first_day_ok">知道了</string>
+
+    <string name="perm_title">需要通知使用权</string>
+    <string name="perm_body">ReNotify 需要读取你的通知来建立历史记录。</string>
+    <string name="perm_hint">如果开关因安全限制不可用：点按下方「打开应用信息」，再点右上角 ⋮ 菜单，选择「允许受限设置」后重试。</string>
+    <string name="allow_access">允许访问</string>
+    <string name="open_app_info">打开应用信息</string>
+
+
+    <string name="onb_title1">解锁安全设置</string>
+    <string name="onb_body1">ReNotify 将通知保存在本地。\n不会上传或共享任何内容。</string>
+    <string name="onb_steps">1. 打开应用信息\n2. 点按右上角 ⋮ 菜单\n3. 允许受限设置</string>
+    <string name="onb_continue">继续</string>
+    <string name="onb_title2">允许通知使用权</string>
+    <string name="onb_body2">在下一屏启用 ReNotify。\n历史记录随即开始记录。</string>
+    <string name="onb_later">稍后</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_general">通用</string>
+    <string name="settings_language">语言</string>
+    <string name="settings_notification_access">通知使用权</string>
+    <string name="settings_section_about">关于</string>
+    <string name="settings_version">版本</string>
+    <string name="settings_privacy">隐私政策</string>
+    <string name="settings_terms">使用条款</string>
+    <string name="settings_contact">联系我们</string>
+
+    <string name="action_snooze">稍后提醒我</string>
+    <string name="snooze_1h">1 小时后</string>
+    <string name="snooze_evening">今晚</string>
+    <string name="snooze_morning">明早</string>
+    <string name="snooze_custom">选择时间…</string>
+    <string name="snooze_set">已设置提醒</string>
+    <string name="settings_export">导出历史记录（CSV）</string>
+    <string name="settings_filter">应用过滤</string>
+    <string name="filter_hint">停用的应用不会被记录。</string>
+
+    <string name="settings_demo">添加演示通知</string>
+    <string name="demo_added">演示通知已添加</string>
+    <string name="compose_title">创建通知</string>
+    <string name="compose_field_title">标题</string>
+    <string name="compose_field_text">内容</string>
+    <string name="compose_icon">图标</string>
+    <string name="compose_date">日期</string>
+    <string name="compose_time">时间</string>
+    <string name="demo_wa_title">小丽</string>
+    <string name="demo_wa_text">你在路上了吗？😊</string>
+    <string name="demo_mail_title">你的账单已就绪</string>
+    <string name="demo_mail_text">账单 #4711：€29.99，8 月 20 日到期</string>
+    <string name="demo_insta_title">anna.k</string>
+    <string name="demo_insta_text">赞了你的照片。</string>
+    <string name="demo_amazon_title">你的包裹今天送达</string>
+    <string name="demo_amazon_text">下午 2 点至 6 点之间送达</string>
+    <string name="demo_bank_title">收到汇款</string>
+    <string name="demo_bank_text">你收到 Max 的 €100.00</string>
+    <string name="demo_spotify_title">为你准备了新歌单</string>
+    <string name="demo_spotify_text">你的每日推荐已就绪</string>
+
+    <string name="channel_name">还原的通知</string>
+    <string name="channel_desc">重新推送历史通知</string>
+
+    <string name="page_of">第 %1$d/%2$d 页</string>
+
+    <string name="tab_history">历史</string>
+    <string name="tab_snoozed">提醒</string>
+    <string name="snoozed_empty_title">暂无定时通知</string>
+    <string name="snoozed_empty_sub">延迟提醒与自建通知会显示在这里。</string>
+    <string name="scheduled_for">定于 %1$s</string>
+    <string name="action_send_now">立即发送</string>
+    <string name="action_cancel_reminder">取消提醒</string>
+
+
+    <string name="tab_trends">趋势</string>
+    <string name="stats_total">条通知已存储</string>
+    <string name="stats_per_day">日均 %1$s 条</string>
+    <string name="stats_vs_week">较上周</string>
+    <string name="stats_top_apps">最活跃应用</string>
+    <string name="stats_others">其他</string>
+    <string name="stats_by_hour">时段分布</string>
+    <string name="stats_peak">通知最多的时段约为 %1$s</string>
+    <string name="stats_week">最近 7 天</string>
+    <string name="stats_empty_title">暂无数据</string>
+    <string name="stats_empty_sub">收到通知后，趋势图表就会出现。</string>
+
+    <string name="battery_title">允许后台活动</string>
+    <string name="battery_body">手机可能为省电而暂停 ReNotify，导致历史记录静默中断。请将 ReNotify 排除出电池优化，避免数据丢失。</string>
+    <string name="battery_allow">允许</string>
+    <string name="settings_battery">电池优化</string>
+    <string name="battery_state_ok">不受限制</string>
+    <string name="battery_state_bad">已受限</string>
+
+    <string name="settings_telemetry">共享使用统计</string>
+
+
+
+    <string name="boost_hint">Boost：点按直达原始通知目标（最长 6 小时）</string>
+
+    <string name="tab_rules">规则</string>
+    <string name="rules_empty_title">还没有规则</string>
+    <string name="rules_empty_sub">自动隐藏不需要的通知。它们仍会保存在历史记录中。</string>
+    <string name="rule_new">新建规则</string>
+    <string name="rule_edit">编辑规则</string>
+    <string name="rule_save">保存</string>
+    <string name="rule_delete">删除规则</string>
+    <string name="rule_blocked_count">已拦截 %1$d 条通知</string>
+    <string name="rule_any_app">任意应用</string>
+    <string name="rule_sentence_when">当来自</string>
+    <string name="rule_sentence_that">其内容</string>
+    <string name="rule_mode_any">任意内容</string>
+    <string name="rule_mode_contains">包含</string>
+    <string name="rule_mode_not">不包含</string>
+    <string name="rule_time_any">任意时间</string>
+    <string name="rule_time_between">在 %1$s 至 %2$s 之间</string>
+    <string name="rule_sentence_then">则</string>
+    <string name="rule_action_hide">隐藏该通知</string>
+    <string name="rule_add_filter">添加</string>
+    <string name="rule_keyword_hint">词语或短语</string>
+    <string name="badge_blocked">已拦截</string>
+    <string name="rule_search_apps">搜索应用</string>
+    <string name="rule_scope_both">标题或正文</string>
+    <string name="rule_scope_title">标题中</string>
+    <string name="rule_scope_text">正文中</string>
+    <string name="delivery_title">提醒方式</string>
+    <string name="delivery_push">顶部横幅</string>
+    <string name="delivery_push_hint">在屏幕顶部以横幅显示</string>
+    <string name="delivery_sound">声音</string>
+    <string name="delivery_sound_hint">播放通知铃声</string>
+    <string name="delivery_vibrate">振动</string>
+    <string name="delivery_vibrate_hint">到达时振动</string>
+    <string name="delivery_flash">闪光灯</string>
+    <string name="delivery_flash_hint">手电筒闪烁三次</string>
+    <string name="delivery_silent">静音</string>
+    <string name="section_apps">应用</string>
+    <string name="widget_hint">点按重发</string>
+    <string name="widget_empty">暂无通知</string>
+    <string name="widget_description">你最新的通知。点按一下即可再次发送。</string>
+    <string name="filter_tab_record">记录</string>
+    <string name="filter_tab_shade">状态栏</string>
+    <string name="shade_filter_title">仅记录选中的应用</string>
+    <string name="shade_filter_hint">被关闭的应用通知会立即从状态栏移除，但仍保存在历史记录中。</string>
+    <string name="shade_filter_empty">没有开启任何应用。所有通知都会被移出状态栏。</string>
+    <string name="shade_filter_protected">来电、闹钟、日历提醒、导航、媒体播放器与运行中的服务始终保持可见。</string>
+    <string name="widget_compact_label">ReNotify 单行组件</string>
+    <string name="widget_compact_description">单行显示最新通知。点按一下即可再次发送。</string>
+    <string name="action_copy">复制文本</string>
+    <string name="action_share">分享文本</string>
+    <string name="toast_copied">文本已复制</string>
+    <string name="swipe_hint">右滑重发，左滑删除。</string>
+    <string name="widget_summary_label">ReNotify 计数</string>
+    <string name="widget_summary_description">今天收到多少通知、来自哪些应用。无需逐条阅读。</string>
+    <string name="widget_summary_today">今天</string>
+    <string name="delete_all">删除全部</string>
+    <string name="delete_all_body">来自 %2$s 的 %1$d 条通知将被删除。此操作不可撤销。</string>
+    <string name="delete_all_body_found">%1$d 条通知将被删除。此操作不可撤销。</string>
+
+    <string name="settings_retention">自动清理历史</string>
+    <string name="retention_never">从不</string>
+    <string name="retention_one_day">1 天</string>
+    <string name="retention_days">%1$d 天</string>
+    <string name="retention_hint">超过该期限的记录每天清理一次。尚未触发的提醒会保留到触发为止。趋势统计仅基于保留的记录。</string>
+    <string name="rule_action_silence">仅静音</string>
+    <string name="rule_silence_hint">通知仍会显示，但没有声音和振动。开启设置中的「真正静音」后完全无声；未开启时，Android 会在应用介入前先响起声音，可能漏出短暂铃声。规则齿轮中的「顶部横幅」开关决定是否仍显示横幅。</string>
+    <string name="telemetry_card_title">帮助 ReNotify 变得更好？</string>
+    <string name="telemetry_card_body">每天一次，ReNotify 可向我们自己的服务器发送简短报告：随机 ID、应用与 Android 版本、语言、存储的通知数量以及崩溃报告。绝不包含通知内容。未经你同意不会发送任何数据，且可随时在设置中更改。</string>
+    <string name="telemetry_allow">允许</string>
+    <string name="telemetry_deny">不用了</string>
+    <string name="settings_real_silence">真正静音（测试版）</string>
+    <string name="settings_real_silence_hint">ReNotify 自行播放每条通知的声音与振动，使静音规则在任何声音响起之前生效。来电不受影响；若 ReNotify 停止运行，Android 将恢复默认的声音行为。</string>
+    <string name="settings_real_silence_waiting">尚未生效：ReNotify 需要通知使用权并保持运行。</string>
+
+</resources>
