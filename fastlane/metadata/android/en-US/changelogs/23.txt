@@ -1,0 +1,3 @@
+- Right after setup the history already holds what was in the status bar.
+- A card on the first day says where the history starts.
+- The "Allow restricted settings" step only shows when Android asks for it.

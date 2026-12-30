@@ -1,0 +1,25 @@
+ReNotify speichert jede Benachrichtigung, auch die weggewischten, und legt sie auf Wunsch mit der ursprünglichen Uhrzeit wieder in deine Benachrichtigungsleiste.
+
+Das ist die quelloffene Ausgabe. Alle Funktionen sind kostenlos, es gibt keine Käufe und keine Werbung. Diese Ausgabe hat keinen Statistik-Server und sendet deshalb nichts.
+
+<b>Was die App kann</b>
+<ul>
+<li>Verlauf: App, Titel, ganzer Text und Uhrzeit jeder Benachrichtigung, nach Apps sortiert und durchsuchbar</li>
+<li>Erneut senden: eine, mehrere oder alle gespeicherten Benachrichtigungen zurück in die Leiste legen</li>
+<li>Später erinnern: in einer Stunde, heute Abend, morgen früh oder zu einer Zeit deiner Wahl</li>
+<li>Regeln: Benachrichtigungen nach App, Stichwort und Uhrzeit ausblenden oder stummschalten; im Verlauf stehen sie trotzdem</li>
+<li>Filter für die Statusleiste: nur die Apps deiner Wahl bleiben sichtbar</li>
+<li>Eigene Benachrichtigungen mit Titel, Text, Datum und Uhrzeit</li>
+<li>Widgets, Trends, automatisches Löschen nach 1 bis 90 Tagen und CSV-Export</li>
+</ul>
+
+<b>Gut zu wissen</b>
+<ul>
+<li>Die Aufzeichnung beginnt, sobald du den Benachrichtigungszugriff erlaubst. Was vorher gelöscht wurde, kann keine App zurückholen.</li>
+<li>Gespeichert wird nur Text, keine Bilder oder Anhänge.</li>
+<li>Android spielt den Ton ab, bevor eine App von der Benachrichtigung erfährt. Trotz Regel kann deshalb ein kurzer Ton zu hören sein.</li>
+<li>Anrufe, Wecker, Navigation und Mediaplayer werden nie ausgeblendet oder stummgeschaltet.</li>
+<li>Die Akkuverwaltung mancher Handys kann Lücken verursachen. Die App zeigt, wie du sie davon ausnimmst.</li>
+</ul>
+
+Die Benachrichtigungen bleiben in einer Datenbank auf deinem Handy. Beim Deinstallieren wird sie gelöscht.
