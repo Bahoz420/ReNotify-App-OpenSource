@@ -1,0 +1,3 @@
+- Direkt nach der Einrichtung steht im Verlauf schon, was in der Statusleiste war.
+- Eine Karte am ersten Tag zeigt, wo der Verlauf beginnt.
+- Der Schritt „Eingeschränkte Einstellungen zulassen“ erscheint nur noch, wenn Android ihn verlangt.

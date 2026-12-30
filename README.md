@@ -192,6 +192,8 @@ reviewed and tested before it ships.
 The code is licensed under the GNU General Public License v3.0, see
 [LICENSE](LICENSE). Copyright Fluxera LLC.
 
-The name ReNotify, the app icon and the images in `docs/` (icon, banners, diagrams and
-screenshots) are not covered by that license. If you publish a modified version, give it a
-different name, icon and application id.
+The app icon and the images in `docs/` and `fastlane/` (icon, banners, diagrams and screenshots) are
+licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), Copyright Fluxera LLC.
+
+These licenses do not cover the name ReNotify or its use as a brand. If you publish a modified
+version, give it a different name, icon and application id.

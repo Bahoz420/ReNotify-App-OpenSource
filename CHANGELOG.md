@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.2
+
+Nothing changes in what the app does. The build is ready for F-Droid: store
+texts in `fastlane/`, no Google dependency block in the APK, and the icon and
+images have a free license of their own.
+
 ## 1.9.1
 
 - Right after setup the history already holds what was in the status bar.

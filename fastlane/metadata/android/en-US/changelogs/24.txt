@@ -1,0 +1,1 @@
+No changes in what the app does. This version makes the app ready for F-Droid.

@@ -1,0 +1,25 @@
+ReNotify keeps every notification you receive, including the ones you swiped away, and can put any of them back into your notification bar with its original time.
+
+This is the open source edition. Every feature is free, there are no purchases and no advertising, and this build has no statistics server, so it sends nothing anywhere.
+
+<b>What it does</b>
+<ul>
+<li>History: app, title, full text and time of every notification, grouped by app and searchable</li>
+<li>Resend: put one, several or all saved notifications back into the notification bar</li>
+<li>Remind me later: in an hour, this evening, tomorrow morning or at a time you pick</li>
+<li>Rules: hide or silence notifications by app, keyword and time of day; hidden ones still land in the history</li>
+<li>Status bar filter: only the apps you choose stay in the status bar</li>
+<li>Your own notifications with any title, text, date and time</li>
+<li>Widgets, trends, auto-delete after 1 to 90 days and CSV export</li>
+</ul>
+
+<b>Good to know</b>
+<ul>
+<li>Recording starts when you grant notification access. No app can bring back what was cleared before that.</li>
+<li>Only text is stored, not images or attachments.</li>
+<li>Android starts a sound before any app is told about the notification, so a silence rule may let a short tone through.</li>
+<li>Calls, alarms, navigation and media players are never hidden or silenced.</li>
+<li>Battery management of some phones can leave gaps. The app shows how to exempt it.</li>
+</ul>
+
+Notifications stay in a local database on your phone. Uninstalling the app deletes it.

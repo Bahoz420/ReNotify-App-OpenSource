@@ -38,8 +38,8 @@ android {
         applicationId = "com.renotify.oss"
         minSdk = 26
         targetSdk = 36
-        versionCode = 23
-        versionName = "1.9.1"
+        versionCode = 24
+        versionName = "1.9.2"
 
         buildConfigField("String", "TELEMETRY_URL", "\"$telemetryUrl\"")
     }
@@ -76,6 +76,11 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
+    }
+    // F-Droid refuses APKs with this block: it is encrypted for Google and nobody else can read it.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
     }
     buildFeatures {
         compose = true
