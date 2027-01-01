@@ -5,6 +5,7 @@
 # ReNotify
 
 [![Build](https://github.com/Bahoz420/ReNotify-App-OpenSource/actions/workflows/build.yml/badge.svg)](https://github.com/Bahoz420/ReNotify-App-OpenSource/actions/workflows/build.yml)
+[![As seen on Open Source Alternatives](https://www.opensourcealternatives.to/badge-osa.svg)](https://www.opensourcealternatives.to)
 
 A notification history for Android. ReNotify keeps every notification you
 receive, including the ones you swiped away, and can put any of them back into
